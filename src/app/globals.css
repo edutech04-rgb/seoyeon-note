@@ -1,0 +1,28 @@
+@import "tailwindcss";
+
+:root {
+  --peach-50: #fff5ee;
+  --peach-100: #ffe8d6;
+  --peach-200: #ffd0b0;
+  --peach-300: #ffb088;
+  --peach-400: #ff8c55;
+  --peach-500: #e8734a;
+  --peach-600: #c85a35;
+  --peach-700: #a44428;
+}
+
+@theme inline {
+  --color-peach-50: var(--peach-50);
+  --color-peach-100: var(--peach-100);
+  --color-peach-200: var(--peach-200);
+  --color-peach-300: var(--peach-300);
+  --color-peach-400: var(--peach-400);
+  --color-peach-500: var(--peach-500);
+  --color-peach-600: var(--peach-600);
+  --color-peach-700: var(--peach-700);
+}
+
+body {
+  background-color: var(--peach-50);
+  font-family: 'Noto Sans KR', Arial, Helvetica, sans-serif;
+}
